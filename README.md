@@ -9,20 +9,25 @@ I build systems that don’t fit in RAM—and then make them faster anyway.
 
 ## 🔬 Current Work
 
-### ⚙️ [Kitpp — C++ HPC Utility Library](https://github.com/bnorthern42/Kitpp)
+### ⚙️ [GridLock — HPC & Parallel Debugger](https://github.com/bnorthern42/GridLock)
 
-A **modular, performance-first C++17 utility library** designed for scientific computing and HPC workflows.
+An open-source graphical debugger built with C++23 and Qt 6 for parallel programming, scientific computing, and HPC environments on Linux.
 
 **Core Capabilities**
 
-* Thread-safe logging (low overhead, multi-thread aware)
-* Scope-based timing + profiling instrumentation
-* Throughput benchmarking (compute + memory)
-* Resource tracking (memory, execution, scaling)
-* Built for **MPI/OpenMP environments**
-* Clean integration with **Meson build system**
+- Multi-rank MPI debugging with GDB/MI3 and LLDB-DAP
+- MPI deadlock detection and collective mismatch analysis
+- Synchronized breakpoints, stepping, and process inspection
+- Cross-rank memory inspection and comparison
+- Scientific array visualization and heap profiling
+- OpenMPI, MPICH, Slurm, and OpenMP support
+- Remote and cross-architecture debugging
 
-> Designed to support **real-world HPC workloads**, not toy examples.
+> Built to make debugging parallel and distributed applications less painful.
+
+[![GitHub Stars](https://img.shields.io/github/stars/bnorthern42/GridLock?style=flat-square)](https://github.com/bnorthern42/GridLock/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/bnorthern42/GridLock?style=flat-square)](https://github.com/bnorthern42/GridLock/releases/latest)
+[![License](https://img.shields.io/github/license/bnorthern42/GridLock?style=flat-square)](https://github.com/bnorthern42/GridLock/blob/master/LICENSE)
 
 ---
 
